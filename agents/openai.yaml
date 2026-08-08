@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书 AI 知识图解"
+  short_description: "策划、核查并制作统一番茄IP风格的AI知识图文笔记"
+  default_prompt: "使用 $create-xiaohongshu-ai-explainers 分析我提供的AI素材，先给出选题建议，再规划并制作小红书知识图解。"
